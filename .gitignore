@@ -1,0 +1,13 @@
+config/cluster_config.sh
+runs/
+__pycache__/
+*.py[cod]
+.venv/
+*.out
+*.err
+*.gbw
+*.hess
+*.tmp
+*.property.txt
+*.trj
+*_trj.xyz
